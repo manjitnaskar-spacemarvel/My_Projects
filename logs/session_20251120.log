@@ -1,0 +1,211 @@
+2025-11-20 17:17:04,275 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:17:08,749 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:17:08,769 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:17:10,191 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:17:10,195 | SERPER: 1/2500 Used | 2499 REMAINING
+2025-11-20 17:17:11,342 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:17:14,270 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:17:14,288 | SERPER: 2/2500 Used | 2498 REMAINING
+2025-11-20 17:17:15,616 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:17:17,411 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:17:17,415 | SERPER: 3/2500 Used | 2497 REMAINING
+2025-11-20 17:17:18,816 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:17:21,269 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:17:21,323 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:17:22,795 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:17:22,798 | TAVILY: 1/1000 Used | 999 REMAINING
+2025-11-20 17:17:23,547 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:17:25,085 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:17:25,088 | TAVILY: 2/1000 Used | 998 REMAINING
+2025-11-20 17:17:25,777 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:17:27,481 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:22:51,164 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:22:53,295 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:22:53,323 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:22:54,858 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:22:54,862 | SERPER: 4/2500 Used | 2496 REMAINING
+2025-11-20 17:22:56,301 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:22:58,622 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:22:58,674 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:23:00,368 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:23:00,372 | TAVILY: 3/1000 Used | 997 REMAINING
+2025-11-20 17:23:01,102 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:23:02,443 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:23:02,447 | TAVILY: 4/1000 Used | 996 REMAINING
+2025-11-20 17:23:03,141 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:23:04,576 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:26:31,596 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:26:33,779 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:26:33,804 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:26:35,549 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:26:35,553 | SERPER: 5/2500 Used | 2495 REMAINING
+2025-11-20 17:26:37,249 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:26:39,698 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:26:39,741 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:26:41,559 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:26:41,564 | TAVILY: 5/1000 Used | 995 REMAINING
+2025-11-20 17:26:42,296 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:26:44,268 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:26:44,272 | TAVILY: 6/1000 Used | 994 REMAINING
+2025-11-20 17:26:44,956 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:26:46,659 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:29:28,876 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:29:31,632 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:29:31,647 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:29:33,603 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:29:33,606 | SERPER: 6/2500 Used | 2494 REMAINING
+2025-11-20 17:29:34,923 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:29:37,661 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:29:37,707 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:29:39,119 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:29:39,122 | TAVILY: 7/1000 Used | 993 REMAINING
+2025-11-20 17:29:39,907 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:29:40,973 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2025-11-20 17:29:40,975 | Google Gemini API error: 503 - The model is overloaded. Please try again later.
+2025-11-20 17:29:40,985 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:29:42,424 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:29:42,429 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:29:44,004 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:29:44,008 | TAVILY: 8/1000 Used | 992 REMAINING
+2025-11-20 17:29:44,695 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:29:48,390 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 17:29:48,392 | AFC is enabled with max remote calls: 10.
+2025-11-20 17:29:50,343 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:02:06,259 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:02:09,011 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:02:09,032 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:02:10,564 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:02:10,567 | SERPER: 7/2500 Used | 2493 REMAINING
+2025-11-20 18:02:11,867 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:02:13,579 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:02:13,627 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:02:15,219 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:02:15,222 | TAVILY: 9/1000 Used | 991 REMAINING
+2025-11-20 18:02:15,975 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:02:17,681 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:02:17,683 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:02:19,841 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:02:19,844 | TAVILY: 10/1000 Used | 990 REMAINING
+2025-11-20 18:02:20,543 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:02:22,423 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:05:36,755 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:05:39,843 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:05:39,867 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:05:41,628 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:05:41,632 | SERPER: 8/2500 Used | 2492 REMAINING
+2025-11-20 18:05:43,010 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:05:44,960 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:05:45,002 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:05:46,753 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:05:46,757 | TAVILY: 11/1000 Used | 989 REMAINING
+2025-11-20 18:05:47,508 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:05:48,908 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:05:48,911 | TAVILY: 12/1000 Used | 988 REMAINING
+2025-11-20 18:05:49,598 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:05:51,412 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:16:30,506 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:16:32,654 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2025-11-20 18:16:32,655 | Google Gemini API error: 503 - The model is overloaded. Please try again later.
+2025-11-20 18:16:32,680 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:16:33,786 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2025-11-20 18:16:33,787 | Google Gemini API error: 503 - The model is overloaded. Please try again later.
+2025-11-20 18:16:33,793 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:16:39,075 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:16:39,089 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:16:42,398 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:16:42,402 | SERPER: 9/2500 Used | 2491 REMAINING
+2025-11-20 18:16:43,915 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:16:46,798 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:16:46,842 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:16:48,433 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:16:48,436 | TAVILY: 13/1000 Used | 987 REMAINING
+2025-11-20 18:16:49,188 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:16:50,815 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:16:50,818 | TAVILY: 14/1000 Used | 986 REMAINING
+2025-11-20 18:16:51,516 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:16:53,306 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:23:12,609 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:23:16,664 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:23:16,691 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:23:18,457 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:23:18,459 | SERPER: 10/2500 Used | 2490 REMAINING
+2025-11-20 18:23:19,926 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:23:25,660 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:23:25,704 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:23:27,034 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:23:27,037 | TAVILY: 15/1000 Used | 985 REMAINING
+2025-11-20 18:23:27,792 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:23:29,219 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:23:29,222 | TAVILY: 16/1000 Used | 984 REMAINING
+2025-11-20 18:23:29,920 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:23:31,296 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:36:37,583 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:36:40,428 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:36:40,445 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:36:42,353 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:36:42,357 | SERPER: 11/2500 Used | 2489 REMAINING
+2025-11-20 18:36:43,918 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:36:46,826 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:36:46,895 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:36:48,372 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:36:48,376 | TAVILY: 17/1000 Used | 983 REMAINING
+2025-11-20 18:36:49,130 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:36:50,184 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:36:50,198 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:36:52,597 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:36:52,601 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:36:53,931 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2025-11-20 18:36:53,931 | Google Gemini API error: 503 - The model is overloaded. Please try again later.
+2025-11-20 18:36:53,939 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:36:56,686 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:36:56,688 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:36:58,495 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:36:58,498 | TAVILY: 18/1000 Used | 982 REMAINING
+2025-11-20 18:36:59,194 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:37:02,725 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:37:02,729 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:37:05,975 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:42:03,141 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:42:05,707 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:42:05,725 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:42:08,511 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:42:08,515 | SERPER: 12/2500 Used | 2488 REMAINING
+2025-11-20 18:42:09,826 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:42:13,260 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:42:13,262 | SERPER: 13/2500 Used | 2487 REMAINING
+2025-11-20 18:42:14,600 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:42:16,648 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:42:16,701 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:42:18,098 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:42:18,101 | TAVILY: 19/1000 Used | 981 REMAINING
+2025-11-20 18:42:18,856 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:42:20,457 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:42:20,460 | TAVILY: 20/1000 Used | 980 REMAINING
+2025-11-20 18:42:21,156 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:42:23,033 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:48:19,096 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:48:21,843 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:48:21,860 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:48:25,485 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:48:25,488 | SERPER: 14/2500 Used | 2486 REMAINING
+2025-11-20 18:48:27,152 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:48:29,937 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:48:29,990 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:48:30,975 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2025-11-20 18:48:30,976 | Google Gemini API error: 503 - The model is overloaded. Please try again later.
+2025-11-20 18:48:30,988 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:48:32,313 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:48:32,316 | TAVILY: 21/1000 Used | 979 REMAINING
+2025-11-20 18:48:33,061 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:48:34,594 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:48:34,596 | TAVILY: 22/1000 Used | 978 REMAINING
+2025-11-20 18:48:35,305 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:48:37,617 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:48:37,635 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:48:38,852 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:48:38,856 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:48:40,306 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2025-11-20 18:48:40,306 | Google Gemini API error: 503 - The model is overloaded. Please try again later.
+2025-11-20 18:48:40,318 | AFC is enabled with max remote calls: 10.
+2025-11-20 18:48:42,902 | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-20 18:48:42,905 | AFC is enabled with max remote calls: 10.
