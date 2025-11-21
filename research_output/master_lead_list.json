@@ -1,49 +1,5 @@
 [
     {
-        "name": "Yellow.ai",
-        "url": "https://yellow.ai/"
-    },
-    {
-        "name": "Fractal Analytics",
-        "url": "https://fractal.ai/"
-    },
-    {
-        "name": "SymphonyAI",
-        "url": "https://www.symphonyai.com/"
-    },
-    {
-        "name": "Happiest Minds Technologies",
-        "url": "https://www.happiestminds.com/"
-    },
-    {
-        "name": "NVIDIA",
-        "url": "https://www.nvidia.com/"
-    },
-    {
-        "name": "OpenXcell",
-        "url": "https://www.openxcell.com/"
-    },
-    {
-        "name": "Yellow.ai",
-        "url": "https://yellow.ai/"
-    },
-    {
-        "name": "Fractal Analytics",
-        "url": "https://fractal.ai/"
-    },
-    {
-        "name": "Yellow.ai",
-        "url": "https://yellow.ai/"
-    },
-    {
-        "name": "Fractal Analytics",
-        "url": "https://fractal.ai/"
-    },
-    {
-        "name": "Happiest Minds Technologies",
-        "url": "https://www.happiestminds.com/"
-    },
-    {
         "name": "Happiest Minds Technologies",
         "url": "https://www.happiestminds.com/"
     },
@@ -56,63 +12,7 @@
         "url": "https://www.datarobot.com/"
     },
     {
-        "name": "Mu Sigma",
-        "url": "https://www.musigma.com/"
-    },
-    {
-        "name": "Fractal Analytics",
-        "url": "https://fractal.ai/"
-    },
-    {
-        "name": "Manthan",
-        "url": "https://www.manthan.com/"
-    },
-    {
         "name": "OpenXcell",
         "url": "https://www.openxcell.com/"
-    },
-    {
-        "name": "Atlassian",
-        "url": "https://www.atlassian.com/"
-    },
-    {
-        "name": "Google",
-        "url": "https://www.google.com/"
-    },
-    {
-        "name": "Microsoft",
-        "url": "https://www.microsoft.com/"
-    },
-    {
-        "name": "IBM",
-        "url": "https://www.ibm.com/in-en/"
-    },
-    {
-        "name": "Intel",
-        "url": "https://www.intel.in/"
-    },
-    {
-        "name": "6sense",
-        "url": "https://6sense.com/"
-    },
-    {
-        "name": "Ambient.ai",
-        "url": "https://ambient.ai/"
-    },
-    {
-        "name": "Fireflies.ai",
-        "url": "https://fireflies.ai/"
-    },
-    {
-        "name": "C3 AI",
-        "url": "https://c3.ai/"
-    },
-    {
-        "name": "SymphonyAI",
-        "url": "https://www.symphonyai.com/"
-    },
-    {
-        "name": "Observe.AI",
-        "url": "https://www.observe.ai/"
     }
 ]
