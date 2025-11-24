@@ -1,18 +1,22 @@
 [
     {
-        "name": "Happiest Minds Technologies",
-        "url": "https://www.happiestminds.com/"
+        "company_name": "Power Finance Corporation",
+        "url": "https://www.pfcindia.co.in/"
     },
     {
-        "name": "NVIDIA",
-        "url": "https://www.nvidia.com/en-in/"
+        "company_name": "Goldman Sachs",
+        "url": "https://www.goldmansachs.com/worldwide/india"
     },
     {
-        "name": "DataRobot",
-        "url": "https://www.datarobot.com/"
+        "company_name": "Screener.in",
+        "url": "https://www.screener.in/"
     },
     {
-        "name": "OpenXcell",
-        "url": "https://www.openxcell.com/"
+        "company_name": "Appreciate Wealth",
+        "url": "https://appreciatewealth.com/"
+    },
+    {
+        "company_name": "Consultancy.in",
+        "url": "https://www.consultancy.in/"
     }
 ]
