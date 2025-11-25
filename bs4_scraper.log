@@ -1,0 +1,6 @@
+2025-11-25 13:53:52,425 - INFO - Scraping URL: https://www.sarvam.ai/
+2025-11-25 13:53:52,795 - INFO - Scraping completed for URL: https://www.sarvam.ai/: 2971 characters extracted.
+2025-11-25 13:53:55,254 - INFO - Scraping URL: https://www.sarvam.ai/contact-us
+2025-11-25 13:53:55,490 - INFO - Scraping completed for URL: https://www.sarvam.ai/contact-us: 385 characters extracted.
+2025-11-25 13:53:57,120 - INFO - Scraping URL: https://www.sarvam.ai/privacy-policy
+2025-11-25 13:53:57,389 - INFO - Scraping completed for URL: https://www.sarvam.ai/privacy-policy: 17709 characters extracted.
